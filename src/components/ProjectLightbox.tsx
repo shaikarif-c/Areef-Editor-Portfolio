@@ -2,7 +2,6 @@ import {AnimatePresence, motion} from 'motion/react';
 import {useEffect} from 'react';
 import type {PortfolioProject} from '../data/portfolio';
 import {FRAMER_EASE, FRAMER_SPRING, FRAMER_SPRING_SNAPPY} from './MotionPrimitives';
-import {ResilientImage} from './ResilientImage';
 
 interface ProjectLightboxProps {
   project: PortfolioProject | null;
@@ -42,23 +41,15 @@ export function ProjectLightbox({project, onClose}: ProjectLightboxProps) {
             animate={{opacity: 1, y: 0, scale: 1, filter: 'blur(0px)'}}
             exit={{opacity: 0, y: 18, scale: 0.96, filter: 'blur(4px)'}}
             transition={{duration: 0.36, ease: FRAMER_EASE}}
-            className="w-full max-w-3xl rounded-lg bg-surface-container border border-outline-variant shadow-2xl overflow-hidden flex flex-col max-h-[90vh]"
+            className="w-full max-w-3xl rounded-lg bg-surface-container border border-outline-variant shadow-2xl overflow-hidden flex flex-col max-h-[92vh]"
             onClick={(e) => e.stopPropagation()}
           >
-            <div className="relative aspect-[16/10] w-full bg-surface-dim overflow-hidden">
-              <motion.div
-                initial={{scale: 1.06}}
-                animate={{scale: 1}}
-                transition={{duration: 0.65, ease: FRAMER_EASE}}
-                className="w-full h-full"
-              >
-                <ResilientImage
-                  src={project.imageUrl}
-                  alt={project.imageAlt}
-                  className="w-full h-full object-cover"
-                  fallbackLabel={project.title}
-                />
-              </motion.div>
+            <div className="flex items-center justify-between gap-4 px-5 py-3.5 border-b border-outline-variant bg-surface-container-low">
+              <div className="flex items-center gap-2 font-mono text-mono-sm text-on-surface-variant min-w-0 truncate">
+                <span className="text-accent font-medium">{project.category}</span>
+                <span aria-hidden="true">·</span>
+                <span className="truncate">{project.deliverable}</span>
+              </div>
               <motion.button
                 type="button"
                 onClick={onClose}
@@ -66,12 +57,22 @@ export function ProjectLightbox({project, onClose}: ProjectLightboxProps) {
                 whileHover={{scale: 1.08, rotate: 90}}
                 whileTap={{scale: 0.92}}
                 transition={FRAMER_SPRING_SNAPPY}
-                className="absolute top-4 right-4 inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-dim/80 backdrop-blur-md border border-outline-variant text-on-surface hover:border-outline transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary"
+                className="shrink-0 inline-flex items-center justify-center w-9 h-9 rounded-full bg-surface-container-high border border-outline-variant text-on-surface hover:border-outline transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary"
               >
                 <span className="material-symbols-outlined text-title-md" aria-hidden="true">
                   close
                 </span>
               </motion.button>
+            </div>
+
+            <div className="relative aspect-video w-full bg-surface-dim overflow-hidden shrink-0">
+              <iframe
+                src={project.embedUrl}
+                title={project.title}
+                allow="autoplay; fullscreen"
+                allowFullScreen
+                className="w-full h-full border-0"
+              />
             </div>
 
             <motion.div
@@ -82,11 +83,6 @@ export function ProjectLightbox({project, onClose}: ProjectLightboxProps) {
             >
               <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-4">
                 <div className="flex flex-col gap-1">
-                  <div className="flex items-center gap-2 font-mono text-mono-sm text-on-surface-variant">
-                    <span>{project.category}</span>
-                    <span aria-hidden="true">·</span>
-                    <span>{project.deliverable}</span>
-                  </div>
                   <h3
                     id="lightbox-project-title"
                     className="font-headline text-headline-md text-on-surface"
@@ -107,7 +103,7 @@ export function ProjectLightbox({project, onClose}: ProjectLightboxProps) {
                   transition={FRAMER_SPRING}
                   className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full bg-primary text-on-primary font-label text-label-lg hover:opacity-95 transition-opacity duration-state-change whitespace-nowrap shrink-0"
                 >
-                  <span>Watch on {project.platformLabel}</span>
+                  <span>Open in {project.platformLabel}</span>
                   <span className="material-symbols-outlined text-title-md" aria-hidden="true">
                     north_east
                   </span>

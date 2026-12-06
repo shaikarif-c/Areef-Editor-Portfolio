@@ -1,15 +1,56 @@
+export type WorkCategory =
+  | 'Personal Branding'
+  | 'Brand Promos'
+  | 'Cinematic Edits'
+  | 'Motion Graphics'
+  | 'Documentary Videos';
+
+export const WORK_CATEGORIES: readonly WorkCategory[] = [
+  'Personal Branding',
+  'Brand Promos',
+  'Cinematic Edits',
+  'Motion Graphics',
+  'Documentary Videos',
+];
+
 export interface PortfolioProject {
   id: string;
   title: string;
   subtitle: string;
-  category: 'Short-Form' | 'Long-Form' | 'Motion Design';
+  category: WorkCategory;
   platformLabel: string;
+  driveFileId: string;
+  embedUrl: string;
   href: string;
   imageUrl: string;
   imageAlt: string;
   summary: string;
   tools: string[];
   deliverable: string;
+}
+
+interface DriveProjectInput {
+  id: string;
+  title: string;
+  subtitle: string;
+  category: WorkCategory;
+  driveFileId: string;
+  imageAlt: string;
+  summary: string;
+  tools: string[];
+  deliverable: string;
+}
+
+function createDriveProject(input: DriveProjectInput): PortfolioProject {
+  const {driveFileId, ...rest} = input;
+  return {
+    ...rest,
+    driveFileId,
+    platformLabel: 'Google Drive',
+    embedUrl: `https://drive.google.com/file/d/${driveFileId}/preview`,
+    href: `https://drive.google.com/file/d/${driveFileId}/view`,
+    imageUrl: `https://lh3.googleusercontent.com/d/${driveFileId}=w1200`,
+  };
 }
 
 export interface ToolkitSoftware {
@@ -72,66 +113,114 @@ export const STRIP_TOOLS = [
 ];
 
 export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
-  {
-    id: 'kinetic-brand-hooks',
-    title: 'Kinetic Brand Hooks',
-    subtitle: 'Short-Form Hooks & Retention Cuts',
-    category: 'Short-Form',
-    platformLabel: 'YouTube (@aq.graphix)',
-    href: 'https://www.youtube.com/@aq.graphix',
-    imageUrl:
-      'https://lh3.googleusercontent.com/aida/ALJJyrDbb8bITZ2BBLSVbMFP54CyGcJoC8WSGsnMi65WC_i4eF8eDCXyUV3aGAfXhReNL-wuu7eu4uwh9WCkRMaqtxePMT9SB3BpP7gGnKBqKObxKSURvPvqaN1Gzm1PzB2YLbnmoRCwddDNcwa39GSnTfKop3Pfb06TngBNMKiwlcZL_EwXf3yq0p9ldNxKh37m5QL-Vg4_SHTu-_tKBprtIvcUWds039CJUgZOvMzFXg-N6HGD0VtV2aT_lH02UM_1Bg',
-    imageAlt: 'Short-form kinetic hooks and reel editing showcase',
+  createDriveProject({
+    id: 'realtor-personal-brand',
+    title: 'Realtor Personal Brand',
+    subtitle: 'Personal Branding · Hook & Pacing',
+    category: 'Personal Branding',
+    driveFileId: '1A46yKw60qy4Xh6bsi48_BNP2VH2ma9wW',
+    imageAlt: 'Realtor personal branding video edit preview frame',
     summary:
-      'High-impact opening three seconds engineered with rhythmic match-cuts, dynamic typography, and punchy riser audio cues to maximize viewer retention across short-form feeds.',
-    tools: ['After Effects', 'CapCut', 'Sound Design'],
-    deliverable: 'Vertical Reels & YouTube Shorts',
-  },
-  {
-    id: 'cinematic-narrative-cut',
-    title: 'Cinematic Narrative Cut',
-    subtitle: 'Long-Form Pacing & Color Grading',
-    category: 'Long-Form',
-    platformLabel: 'YouTube (@aq.graphix)',
-    href: 'https://www.youtube.com/@aq.graphix',
-    imageUrl:
-      'https://lh3.googleusercontent.com/aida/ALJJyrBepR2oSf44Cf81HbATQe-mbzggPpdCFDgjf9YcuUH_d3SmXnuR0sVNKj3tn2zhsBTzlpfJdaFPhOmUHa0kymC8tQvkoZIHffK3L7rNUfOwa1hWeLiOjYMnt1uzme6OblN0qZUOz40eReV7GHCQ2vlpZZTDtfLIQy7WljGPVcuKFUlz5rpakhNyurMF45er6xLwnLhxg6dOZ-5rp0lfbr6OAXtPZtDPOYUGCwkSMA46OCQ95uLtlFQbelucz88',
-    imageAlt: 'Long-form cinematic narrative and color grading frame',
+      'Clean talking-head pacing paired with crisp kinetic captions, punchy B-roll cutaways, and subtle sound effects tailored to build authority and trust for a real estate personal brand.',
+    tools: ['CapCut', 'After Effects', 'Sound Design'],
+    deliverable: 'Personal Branding Reel',
+  }),
+  createDriveProject({
+    id: 'product-light-brand',
+    title: 'Product Light Showcase',
+    subtitle: 'Personal Branding · Visual Storytelling',
+    category: 'Personal Branding',
+    driveFileId: '1OQrkg159qW9bqTJxpL1VMWQlBCkm_4sD',
+    imageAlt: 'Product lighting personal branding video edit preview frame',
     summary:
-      'Story-driven long-form timeline built around deliberate breathing room, custom filmic LUT balance, and seamless J/L audio bridges that carry emotional momentum.',
-    tools: ['After Effects', 'Color Grading', 'Look Dev'],
-    deliverable: '16:9 YouTube Feature Edit',
-  },
-  {
-    id: '3d-motion-title-sequence',
-    title: '3D Motion Title Sequence',
-    subtitle: 'After Effects & Motion Design',
-    category: 'Motion Design',
-    platformLabel: 'Instagram (@aq.graphix)',
-    href: 'https://www.instagram.com/aq.graphix/',
-    imageUrl:
-      'https://lh3.googleusercontent.com/aida/ALJJyrDI_kvq9eCxjfmdzDAhhBNhtDm2JYVxZmAcNfuy0GSQ_JhttdHuULjQAUu0qnvDdsz0UZvkRuofQn1mKXZl1DAUL1LKUs4lgvojhVV3rPcizMULOXajgOoD32gt9XqAB_3PpMC6boZwfTkuvWXdaIZOJSVOdNCik8aSBMLq4TSeDLv8hCPy_RFCsh4mHSSSYQfcDZYJaIHqRtk75sx_wa6S1I4nM54Yc1HUDtvas-2470VMk7Rnp_E1rzw-S02qHw',
-    imageAlt: '3D motion graphics and After Effects visual sequence',
+      'Creator-focused storytelling edit highlighting studio lighting setups with tight rhythmic cuts, clean visual callouts, and smooth motion transitions that keep viewers engaged.',
+    tools: ['After Effects', 'CapCut', 'Color Grading'],
+    deliverable: 'Personal Branding Short',
+  }),
+  createDriveProject({
+    id: 'digital-marketing-brand',
+    title: 'Digital Marketing Edit',
+    subtitle: 'Personal Branding · Retention Cuts',
+    category: 'Personal Branding',
+    driveFileId: '1mm1zMyY1h8zY4aHFTzTf5aDWmjB492qA',
+    imageAlt: 'Digital marketing personal branding video edit preview frame',
     summary:
-      'Layered 3D camera choreography, custom graph-editor easing curves, and tactile lighting passes designed to elevate brand intros and title cards.',
-    tools: ['After Effects', 'Alight Motion', 'Photoshop'],
-    deliverable: 'Motion Identity & Title Package',
-  },
-  {
-    id: 'high-retention-creator-reel',
-    title: 'High-Retention Creator Reel',
-    subtitle: 'Speed Ramps & Sound Design',
-    category: 'Short-Form',
-    platformLabel: 'Instagram (@aq.graphix)',
-    href: 'https://www.instagram.com/aq.graphix/',
-    imageUrl:
-      'https://lh3.googleusercontent.com/aida/ALJJyrDcXl8lQuZIarfkTm_rgceuJ725fQ-naOZagMyOBAsP8gM1kUu8IBp3rBnyse8trxuZpDRh2WvsCsayfGNYnG3v4Oz70JauCLaBYKMvQe0OOLKlOwsivvSArDdl3ZkpoKLXDRZQxrve0QL0uh8yytMcB4WW55V0IdD0PnGL_B7cLXBsJd3TmSRSxE1Jv3hjEi8esn-0Tu-nX8azuBl9E0q26PZDP-xlYEllSLTibHOAMKG7LibdIAHr4c5xvQ',
-    imageAlt: 'High-energy automotive and lifestyle reel edit',
-    summary:
-      'Beat-synced velocity curves, optical flow speed ramps, and layered foley sound design tuned for high replay value on creator channels.',
+      'High-retention educational edit featuring dynamic text emphasis, screen-focused motion callouts, and crisp audio polish built for social feeds.',
     tools: ['CapCut', 'Alight Motion', 'Sound Design'],
-    deliverable: 'Creator Promo Reel',
-  },
+    deliverable: 'Personal Branding Video',
+  }),
+  createDriveProject({
+    id: 'deepraj-pickles-promo',
+    title: 'Deepraj Pickles Promo',
+    subtitle: 'Brand Promos · Commercial Cut',
+    category: 'Brand Promos',
+    driveFileId: '1yxtg_eW7fCIYMdFH9hY-_7Hkk0Y23En7',
+    imageAlt: 'Deepraj Pickles brand promotional video preview frame',
+    summary:
+      'Appetite-driven brand promo balancing vibrant color grading, rhythmic product reveals, and crisp graphic overlays to showcase the Deepraj Pickles brand.',
+    tools: ['After Effects', 'CapCut', 'Color Grading'],
+    deliverable: 'Brand Promotional Video',
+  }),
+  createDriveProject({
+    id: 'flood-restoration-promo',
+    title: 'Flood Restoration Promo',
+    subtitle: 'Brand Promos · Service Spotlight',
+    category: 'Brand Promos',
+    driveFileId: '1fMwVSuQAwwI2DsPjAYw_Q47wqbBht9UG',
+    imageAlt: 'Flood restoration service promo video preview frame',
+    summary:
+      'Fast-paced service promo structured around clear problem-solution pacing, bold on-screen messaging, and clean audio mixing to drive client inquiries.',
+    tools: ['CapCut', 'Photoshop', 'Sound Design'],
+    deliverable: 'Commercial Service Promo',
+  }),
+  createDriveProject({
+    id: 'stainless-steel-cinematic',
+    title: 'Stainless Steel Cinematic',
+    subtitle: 'Cinematic Edits · Speed Ramps & Look Dev',
+    category: 'Cinematic Edits',
+    driveFileId: '1P7-_M_OVVq7irEr0AYAPTyJUGXZaVvJO',
+    imageAlt: 'Stainless steel cinematic video edit preview frame',
+    summary:
+      'Atmospheric cinematic edit driven by smooth speed ramps, metallic highlight grading, and layered foley sound design that elevates industrial visuals into a sleek showcase.',
+    tools: ['After Effects', 'Color Grading', 'Sound Design'],
+    deliverable: 'Cinematic Showcase Edit',
+  }),
+  createDriveProject({
+    id: 'saas-motion-explainer',
+    title: 'SaaS Motion Explainer',
+    subtitle: 'Motion Graphics · UI & Kinetic Type',
+    category: 'Motion Graphics',
+    driveFileId: '1bjcqikqF2dwOIs-7C9RllwRsmhgspNgf',
+    imageAlt: 'SaaS motion graphics video edit preview frame',
+    summary:
+      'Custom keyframed UI animations, smooth graph-editor easing curves, and clean typographic hierarchy crafted to communicate a SaaS product clearly and dynamically.',
+    tools: ['After Effects', 'Alight Motion', 'Photoshop'],
+    deliverable: 'SaaS Motion Graphics Edit',
+  }),
+  createDriveProject({
+    id: 'big-bang-theory-documentary',
+    title: 'Big Bang Theory Documentary',
+    subtitle: 'Documentary Videos · Narrative Pacing',
+    category: 'Documentary Videos',
+    driveFileId: '1MCmuEBgdz6LbQQkE3vz8d1XZ75VxJXVv',
+    imageAlt: 'Big Bang Theory documentary style video edit preview frame',
+    summary:
+      'Narrative documentary edit weaving archival visuals, atmospheric soundscapes, and deliberate J/L audio bridges to sustain viewer curiosity across a deeper story arc.',
+    tools: ['After Effects', 'CapCut', 'Look Dev'],
+    deliverable: 'Documentary Feature Edit',
+  }),
+  createDriveProject({
+    id: 'two-oceans-documentary',
+    title: 'Two Oceans Documentary',
+    subtitle: 'Documentary Videos · Visual Storytelling',
+    category: 'Documentary Videos',
+    driveFileId: '1BYF184h7LjakoKBq2nxg46g4Y-Ri8isk',
+    imageAlt: 'Two Oceans documentary video edit preview frame',
+    summary:
+      'Cinematic documentary storytelling combining immersive ocean imagery, balanced color grading, and measured voiceover pacing for maximum narrative impact.',
+    tools: ['CapCut', 'Color Grading', 'Sound Design'],
+    deliverable: 'Documentary Storytelling Edit',
+  }),
 ];
 
 export const TOOLKIT_SOFTWARE: ToolkitSoftware[] = [
