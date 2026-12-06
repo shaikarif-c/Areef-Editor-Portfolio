@@ -10,6 +10,7 @@ import {FooterSection} from './components/FooterSection';
 import {HeroSection} from './components/HeroSection';
 import {ScrollProgressBar} from './components/MotionPrimitives';
 import {Navbar} from './components/Navbar';
+import {ReviewsSection} from './components/ReviewsSection';
 import {ToolkitSection} from './components/ToolkitSection';
 import {WorksSection} from './components/WorksSection';
 
@@ -25,6 +26,7 @@ export default function App() {
           <EditorialQuote />
           <ToolkitSection />
           <AboutSection />
+          <ReviewsSection />
         </main>
         <FooterSection />
       </div>

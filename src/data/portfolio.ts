@@ -76,6 +76,16 @@ export interface CapabilityCard {
   relatedSoftwareIds: string[];
 }
 
+export interface ClientReview {
+  id: string;
+  name: string;
+  role: string;
+  category: WorkCategory;
+  rating: number;
+  quote: string;
+  initials: string;
+}
+
 export const PROFILE = {
   name: 'Shaik Areef',
   roleShort: 'Motion Graphics Specialist',
@@ -311,5 +321,38 @@ export const CAPABILITY_CARDS: CapabilityCard[] = [
     tiltClass: 'md:rotate-2',
     tags: ['Photoshop', 'Canva', 'Thumbnails'],
     relatedSoftwareIds: ['photoshop', 'canva'],
+  },
+];
+
+export const CLIENT_REVIEWS: ClientReview[] = [
+  {
+    id: 'review-saas-motion',
+    name: 'Rohan Mehta',
+    role: 'SaaS Founder',
+    category: 'Motion Graphics',
+    rating: 5,
+    quote:
+      'Areef turned our product walkthrough into a crisp motion graphics edit. Clean easing, sharp typography, and instant visual clarity.',
+    initials: 'RM',
+  },
+  {
+    id: 'review-personal-brand',
+    name: 'Karthik Reddy',
+    role: 'Real Estate Advisor',
+    category: 'Personal Branding',
+    rating: 5,
+    quote:
+      'My short-form reels finally hold attention past the first three seconds. His pacing, captions, and sound design elevated my brand.',
+    initials: 'KR',
+  },
+  {
+    id: 'review-brand-promo',
+    name: 'Ananya Verma',
+    role: 'D2C Brand Owner',
+    category: 'Brand Promos',
+    rating: 5,
+    quote:
+      'Fast turnaround and zero back-and-forth. He nailed the color grade, speed ramps, and audio rhythm for our promo on the first cut.',
+    initials: 'AV',
   },
 ];
