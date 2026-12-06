@@ -1,0 +1,650 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shaik Areef — Video Editor &amp; Motion Graphics Specialist</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="2cb585f579418de6===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#D9003F',
+        'on-primary': '#FFFFFF',
+        'accent': '#EA0044',
+        'surface': '#141414',
+        'surface-dim': '#101010',
+        'surface-container-low': '#181818',
+        'surface-container': '#1E1E1E',
+        'surface-container-high': '#262626',
+        'on-surface': '#F5F5F5',
+        'on-surface-variant': '#A3A3A3',
+        'outline': '#404040',
+        'outline-variant': '#2C2C2C',
+        'success': '#22C55E',
+        'on-success': '#052E16',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Fragment Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-xl': ['112px', { lineHeight: '108px', letterSpacing: '-3px', fontWeight: '700' }],
+        'display-xl-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'headline-lg': ['40px', { lineHeight: '48px', letterSpacing: '-1px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'mono-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'card-hover': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-hover': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'card-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Fragment+Mono&amp;family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+
+    @keyframes framerReveal {
+      from {
+        opacity: 0;
+        transform: translateY(24px) scale(0.98);
+        filter: blur(8px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+        filter: blur(0);
+      }
+    }
+
+    @keyframes heroWordReveal {
+      from {
+        opacity: 0;
+        transform: translateY(32px);
+        filter: blur(10px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+        filter: blur(0);
+      }
+    }
+
+    .hero-animate-1 {
+      animation: heroWordReveal 0.8s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+    .hero-animate-2 {
+      animation: framerReveal 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.12s both;
+    }
+    .hero-animate-3 {
+      animation: framerReveal 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.24s both;
+    }
+
+    @keyframes scrollGlide {
+      from {
+        transform: translateY(16px) scale(0.985);
+      }
+      to {
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    @supports (animation-timeline: view()) {
+      .reveal-on-scroll {
+        animation: scrollGlide linear both;
+        animation-timeline: view();
+        animation-range: entry 0% cover 25%;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .hero-animate-1, .hero-animate-2, .hero-animate-3, .reveal-on-scroll {
+        animation: none !important;
+        transition: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+        filter: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Floating Frosted-Glass Pill Navigation -->
+    <header class="sticky top-0 z-50 pt-5 px-gutter-lg flex justify-center">
+      <nav aria-label="Primary navigation" class="w-full max-w-2xl rounded-full bg-surface-container/60 backdrop-blur-xl border border-on-surface/15 px-3 py-2 flex items-center justify-between gap-gutter-md shadow-2xl">
+        <a href="#overview" class="flex items-center gap-gutter-sm pl-1 pr-2 rounded-full focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAeEMTZhyP22EiL4IOeNCRWjHK050LQI9FUOOdpFiDtQ_uDHC1Xf_24Y_dT1KOd252_YjJn9tW2aoG6obHhd711kSTJwDm033tJCYan7RuKUYE136HHTYwan_8shE-WbflUbKdrP74Pidz4oc9DL8hk5kevK1uOe_s-U32956A2QklEdwv0wL58ny7JCU01WvHW97O6j86vj5KpZ1hTjjqQj8qLb0IlLLJ2eEaHYxI3eWxfR6SQjX1bcg" alt="Shaik Areef avatar" class="w-8 h-8 rounded-full object-cover border border-outline-variant" data-stitch-original-src="7c2c41fce200ff77===../../images/hero_avatar_3d.jpg">
+          <span data-design-text-token="label-lg" class="font-headline text-label-lg text-on-surface">Shaik Areef</span>
+        </a>
+
+        <div class="flex items-center gap-gutter-md">
+          <a href="#works" data-design-text-token="label-lg" class="hidden sm:inline-block font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Works</a>
+          <a href="#toolkit" data-design-text-token="label-lg" class="hidden sm:inline-block font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Toolkit</a>
+          <a href="#about" data-design-text-token="label-lg" class="hidden sm:inline-block font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">About</a>
+          <a href="#contact" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-5 py-2 rounded-full bg-primary text-on-primary font-label text-label-lg hover:opacity-90 transition-opacity duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Contact</span>
+          </a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- Hero / Overview Section (Giant Typography Framing 3D Avatar + Bottom Split) -->
+      <section id="overview" class="max-w-6xl mx-auto px-gutter-lg pt-8 pb-14 relative overflow-hidden">
+        <!-- Giant Background Typography -->
+        <div class="relative flex flex-col items-center justify-center pt-2 pb-4">
+          <div class="hero-animate-1 select-none text-center pointer-events-none flex flex-col items-center leading-none">
+            <span data-design-text-token="display-xl" class="font-display text-display-xl-mobile md:text-display-xl text-on-surface tracking-tight uppercase">SHAPE</span>
+            <span data-design-text-token="display-xl" class="font-display text-display-xl-mobile md:text-display-xl text-accent tracking-tight uppercase">CREATIVELY</span>
+          </div>
+
+          <!-- Centered 3D Avatar Framing Below Display Type -->
+          <div class="hero-animate-2 relative z-10 -mt-4 sm:-mt-8 md:-mt-10 w-64 h-64 sm:w-80 sm:h-80 md:w-96 md:h-96 rounded-full overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAeEMTZhyP22EiL4IOeNCRWjHK050LQI9FUOOdpFiDtQ_uDHC1Xf_24Y_dT1KOd252_YjJn9tW2aoG6obHhd711kSTJwDm033tJCYan7RuKUYE136HHTYwan_8shE-WbflUbKdrP74Pidz4oc9DL8hk5kevK1uOe_s-U32956A2QklEdwv0wL58ny7JCU01WvHW97O6j86vj5KpZ1hTjjqQj8qLb0IlLLJ2eEaHYxI3eWxfR6SQjX1bcg" alt="3D stylized portrait of Shaik Areef" class="w-full h-full object-cover" data-stitch-original-src="7c2c41fce200ff77===../../images/hero_avatar_3d.jpg">
+            <div class="absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-surface to-transparent pointer-events-none"></div>
+          </div>
+        </div>
+
+        <!-- Bottom Left Intro + Bottom Right CTA Pill -->
+        <div class="hero-animate-3 flex flex-col sm:flex-row sm:items-end justify-between gap-gutter-lg pt-4">
+          <div class="flex flex-col gap-gutter-xs max-w-sm text-left">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant uppercase tracking-widest">Motion Graphics Specialist</span>
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+              Curious and passionate, I&#39;m a video editor focused on creating clean, engaging content that holds attention.
+            </p>
+          </div>
+
+          <a href="https://wa.me/918309355948" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="self-start sm:self-auto inline-flex items-center gap-gutter-sm px-6 py-3 rounded-full bg-primary text-on-primary font-label text-label-lg shadow-xl hover:opacity-90 transition-opacity duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Let&#39;s Collaborate</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Monochrome Strip (Craft Highlights & Toolkit Marks) -->
+      <section aria-label="Toolkit and craft highlights" class="border-y border-outline-variant bg-surface-container-low/50">
+        <div class="max-w-5xl mx-auto px-gutter-lg py-5 flex flex-wrap items-center justify-between gap-gutter-lg">
+          <div class="flex items-center gap-gutter-md">
+            <div class="flex items-center gap-1 text-accent" aria-hidden="true">
+              <span class="material-symbols-outlined text-label-lg" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+              <span class="material-symbols-outlined text-label-lg" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+              <span class="material-symbols-outlined text-label-lg" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+              <span class="material-symbols-outlined text-label-lg" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+              <span class="material-symbols-outlined text-label-lg" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+            </div>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface">Short-Form &amp; Cinematic Edits</span>
+          </div>
+          <div class="flex flex-wrap items-center gap-gutter-lg text-on-surface-variant">
+            <span data-design-text-token="label-lg" class="font-headline text-label-lg">Photoshop</span>
+            <span data-design-text-token="label-lg" class="font-headline text-label-lg">After Effects</span>
+            <span data-design-text-token="label-lg" class="font-headline text-label-lg">CapCut</span>
+            <span data-design-text-token="label-lg" class="font-headline text-label-lg">Canva</span>
+            <span data-design-text-token="label-lg" class="font-headline text-label-lg">Alight Motion</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Floating Frosted-Glass Quick Contact Pill -->
+      <div class="sticky top-20 z-40 flex justify-center px-gutter-lg pt-6 pointer-events-none">
+        <div class="pointer-events-auto rounded-full bg-surface-container/65 backdrop-blur-xl border border-on-surface/15 px-5 py-2.5 flex flex-wrap items-center justify-center gap-gutter-lg shadow-2xl">
+          <div class="text-left">
+            <p data-design-text-token="label-sm" class="font-headline text-label-sm text-on-surface">Speak to me</p>
+            <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">WhatsApp, Telegram, or Email</p>
+          </div>
+          <div class="flex items-center gap-gutter-sm">
+            <a href="https://wa.me/918309355948" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Direct" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-primary text-on-primary hover:opacity-90 transition-opacity duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+            </a>
+            <a href="mailto:shaikareef2005@gmail.com" aria-label="Email Shaik Areef" data-component-id="button-icon-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container-high border border-outline-variant text-on-surface hover:border-outline transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">mail</span>
+            </a>
+            <a href="https://www.youtube.com/@aq.graphix" target="_blank" rel="noopener noreferrer" aria-label="YouTube Channel" data-component-id="button-icon-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container-high border border-outline-variant text-on-surface hover:border-outline transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">smart_display</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- My Creative Works / Featured Portfolio -->
+      <section id="works" class="reveal-on-scroll max-w-5xl mx-auto px-gutter-lg py-16">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-gutter-md mb-10">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant uppercase tracking-widest">My Creative Works</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">
+              Featured <span class="text-accent">Portfolio</span>
+            </h2>
+          </div>
+          <div class="flex items-center gap-gutter-md">
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant max-w-md text-pretty">
+              A showcase of short-form hooks, long-form narratives, and cinematic edits designed to hold viewer attention.
+            </p>
+            <span class="hidden md:inline-block w-3 h-3 rounded-full bg-accent shrink-0" aria-hidden="true"></span>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+          <!-- Project 1 -->
+          <a href="https://www.youtube.com/@aq.graphix" target="_blank" rel="noopener noreferrer" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col h-full rounded-lg overflow-hidden bg-surface-container border border-outline-variant hover:border-outline transition-colors duration-card-hover ease-card-hover">
+            <div class="aspect-[4/3] w-full overflow-hidden bg-surface-dim">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDbb8bITZ2BBLSVbMFP54CyGcJoC8WSGsnMi65WC_i4eF8eDCXyUV3aGAfXhReNL-wuu7eu4uwh9WCkRMaqtxePMT9SB3BpP7gGnKBqKObxKSURvPvqaN1Gzm1PzB2YLbnmoRCwddDNcwa39GSnTfKop3Pfb06TngBNMKiwlcZL_EwXf3yq0p9ldNxKh37m5QL-Vg4_SHTu-_tKBprtIvcUWds039CJUgZOvMzFXg-N6HGD0VtV2aT_lH02UM_1Bg" alt="Short-form kinetic hooks and reel editing showcase" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-card-hover ease-card-hover" data-stitch-original-src="d181a62d8c47dfd9===../../images/work_shortform_hooks.jpg">
+            </div>
+            <header class="p-5 flex items-center justify-between gap-gutter-md">
+              <div>
+                <h3 data-design-text-token="title-md" class="font-headline text-title-md text-on-surface">Kinetic Brand Hooks</h3>
+                <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Short-Form Hooks &amp; Retention Cuts</p>
+              </div>
+              <span class="shrink-0 whitespace-nowrap inline-flex items-center gap-1 font-label text-label-sm text-on-surface-variant group-hover:text-on-surface">
+                <span class="material-symbols-outlined text-label-lg" aria-hidden="true">north_east</span>
+                <span data-design-text-token="label-sm">View Work</span>
+              </span>
+            </header>
+          </a>
+
+          <!-- Project 2 -->
+          <a href="https://www.youtube.com/@aq.graphix" target="_blank" rel="noopener noreferrer" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col h-full rounded-lg overflow-hidden bg-surface-container border border-outline-variant hover:border-outline transition-colors duration-card-hover ease-card-hover">
+            <div class="aspect-[4/3] w-full overflow-hidden bg-surface-dim">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBepR2oSf44Cf81HbATQe-mbzggPpdCFDgjf9YcuUH_d3SmXnuR0sVNKj3tn2zhsBTzlpfJdaFPhOmUHa0kymC8tQvkoZIHffK3L7rNUfOwa1hWeLiOjYMnt1uzme6OblN0qZUOz40eReV7GHCQ2vlpZZTDtfLIQy7WljGPVcuKFUlz5rpakhNyurMF45er6xLwnLhxg6dOZ-5rp0lfbr6OAXtPZtDPOYUGCwkSMA46OCQ95uLtlFQbelucz88" alt="Long-form cinematic narrative and color grading frame" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-card-hover ease-card-hover" data-stitch-original-src="aa430269e1d4b946===../../images/work_narrative_cut.jpg">
+            </div>
+            <header class="p-5 flex items-center justify-between gap-gutter-md">
+              <div>
+                <h3 data-design-text-token="title-md" class="font-headline text-title-md text-on-surface">Cinematic Narrative Cut</h3>
+                <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Long-Form Pacing &amp; Color Grading</p>
+              </div>
+              <span class="shrink-0 whitespace-nowrap inline-flex items-center gap-1 font-label text-label-sm text-on-surface-variant group-hover:text-on-surface">
+                <span class="material-symbols-outlined text-label-lg" aria-hidden="true">north_east</span>
+                <span data-design-text-token="label-sm">View Work</span>
+              </span>
+            </header>
+          </a>
+
+          <!-- Project 3 -->
+          <a href="https://www.instagram.com/aq.graphix/" target="_blank" rel="noopener noreferrer" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col h-full rounded-lg overflow-hidden bg-surface-container border border-outline-variant hover:border-outline transition-colors duration-card-hover ease-card-hover">
+            <div class="aspect-[4/3] w-full overflow-hidden bg-surface-dim">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDI_kvq9eCxjfmdzDAhhBNhtDm2JYVxZmAcNfuy0GSQ_JhttdHuULjQAUu0qnvDdsz0UZvkRuofQn1mKXZl1DAUL1LKUs4lgvojhVV3rPcizMULOXajgOoD32gt9XqAB_3PpMC6boZwfTkuvWXdaIZOJSVOdNCik8aSBMLq4TSeDLv8hCPy_RFCsh4mHSSSYQfcDZYJaIHqRtk75sx_wa6S1I4nM54Yc1HUDtvas-2470VMk7Rnp_E1rzw-S02qHw" alt="3D motion graphics and After Effects visual sequence" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-card-hover ease-card-hover" data-stitch-original-src="b15aed9ef7854cf9===../../images/work_motion_graphics.jpg">
+            </div>
+            <header class="p-5 flex items-center justify-between gap-gutter-md">
+              <div>
+                <h3 data-design-text-token="title-md" class="font-headline text-title-md text-on-surface">3D Motion Title Sequence</h3>
+                <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">After Effects &amp; Motion Design</p>
+              </div>
+              <span class="shrink-0 whitespace-nowrap inline-flex items-center gap-1 font-label text-label-sm text-on-surface-variant group-hover:text-on-surface">
+                <span class="material-symbols-outlined text-label-lg" aria-hidden="true">north_east</span>
+                <span data-design-text-token="label-sm">View Work</span>
+              </span>
+            </header>
+          </a>
+
+          <!-- Project 4 -->
+          <a href="https://www.instagram.com/aq.graphix/" target="_blank" rel="noopener noreferrer" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col h-full rounded-lg overflow-hidden bg-surface-container border border-outline-variant hover:border-outline transition-colors duration-card-hover ease-card-hover">
+            <div class="aspect-[4/3] w-full overflow-hidden bg-surface-dim">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDcXl8lQuZIarfkTm_rgceuJ725fQ-naOZagMyOBAsP8gM1kUu8IBp3rBnyse8trxuZpDRh2WvsCsayfGNYnG3v4Oz70JauCLaBYKMvQe0OOLKlOwsivvSArDdl3ZkpoKLXDRZQxrve0QL0uh8yytMcB4WW55V0IdD0PnGL_B7cLXBsJd3TmSRSxE1Jv3hjEi8esn-0Tu-nX8azuBl9E0q26PZDP-xlYEllSLTibHOAMKG7LibdIAHr4c5xvQ" alt="High-energy automotive and lifestyle reel edit" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-card-hover ease-card-hover" data-stitch-original-src="08aef90579a5a755===../../images/work_creator_reel.jpg">
+            </div>
+            <header class="p-5 flex items-center justify-between gap-gutter-md">
+              <div>
+                <h3 data-design-text-token="title-md" class="font-headline text-title-md text-on-surface">High-Retention Creator Reel</h3>
+                <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Speed Ramps &amp; Sound Design</p>
+              </div>
+              <span class="shrink-0 whitespace-nowrap inline-flex items-center gap-1 font-label text-label-sm text-on-surface-variant group-hover:text-on-surface">
+                <span class="material-symbols-outlined text-label-lg" aria-hidden="true">north_east</span>
+                <span data-design-text-token="label-sm">View Work</span>
+              </span>
+            </header>
+          </a>
+        </div>
+
+        <div class="mt-10 flex flex-wrap items-center justify-center gap-gutter-lg">
+          <a href="https://www.youtube.com/@aq.graphix" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">View all edits on YouTube (@aq.graphix)</span>
+            <span class="material-symbols-outlined text-label-lg" aria-hidden="true">north_east</span>
+          </a>
+          <a href="https://www.instagram.com/aq.graphix/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Instagram (@aq.graphix)</span>
+            <span class="material-symbols-outlined text-label-lg" aria-hidden="true">north_east</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Editorial Craft Statement -->
+      <section class="reveal-on-scroll max-w-3xl mx-auto px-gutter-lg py-20 text-center flex flex-col items-center gap-gutter-lg">
+        <blockquote data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface text-balance">
+          “I shape raw footage into smooth, engaging visuals, bringing stories to life through expert pacing, color grading, and timing.”
+        </blockquote>
+        <div class="flex items-center gap-gutter-sm">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDFHZovwv7gpXjwCoY_J631wmDX4Wz_mRXlkxOQQGx_6zU2YRJXFTG0dMQ68Xfr5OCw3eRUrdeqipmAanhw210i2aFGW4z95_nrBVs2KVgrtskXHCSHIMD3nB4cSGTLyqBCXutWYG7ZTfRaWoGdHTvczu9RQYwCEW6rmV0cUqUpkxf_U48dAphO9yYFWPP2-pxv43e1CKphvggxvjh8CKt5aASqFFSskMbTu9ruyVwp1v3oZJA99vxdzA" alt="Shaik Areef" class="w-10 h-10 rounded-full object-cover border border-outline-variant" data-stitch-original-src="e1e3d031a1dec7bd===../../images/about_portrait.jpg">
+          <div class="text-left">
+            <p data-design-text-token="label-lg" class="font-headline text-label-lg text-on-surface">Shaik Areef</p>
+            <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Video Editor &amp; Motion Graphics Specialist</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Professional Toolkit & Tilted Capability Stack -->
+      <section id="toolkit" class="reveal-on-scroll max-w-5xl mx-auto px-gutter-lg py-20">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+          <!-- Left Sticky Intro & Software Badges -->
+          <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant uppercase tracking-widest">Tools that I use</span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">Professional Toolkit</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                Industry-standard editing, compositing, and graphic design tools combined for fast turnarounds and studio-grade polish.
+              </p>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-3">
+              <!-- Ps Photoshop -->
+              <span data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="inline-flex items-center gap-gutter-sm px-4 py-2 rounded-full bg-surface-container border border-outline-variant text-on-surface font-label text-label-lg">
+                <span class="inline-flex items-center justify-center w-6 h-6 rounded-sm bg-primary font-mono text-label-sm text-on-primary" aria-hidden="true">Ps</span>
+                <span data-design-text-token="label-lg">Photoshop</span>
+              </span>
+              <!-- Ae After Effects -->
+              <span data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="inline-flex items-center gap-gutter-sm px-4 py-2 rounded-full bg-surface-container border border-outline-variant text-on-surface font-label text-label-lg">
+                <span class="inline-flex items-center justify-center w-6 h-6 rounded-sm bg-primary font-mono text-label-sm text-on-primary" aria-hidden="true">Ae</span>
+                <span data-design-text-token="label-lg">After Effects</span>
+              </span>
+              <!-- CapCut -->
+              <span data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="inline-flex items-center gap-gutter-sm px-4 py-2 rounded-full bg-surface-container border border-outline-variant text-on-surface font-label text-label-lg">
+                <span class="inline-flex items-center justify-center w-6 h-6 rounded-sm bg-surface-container-high text-on-surface" aria-hidden="true">
+                  <span class="material-symbols-outlined text-label-lg">content_cut</span>
+                </span>
+                <span data-design-text-token="label-lg">CapCut</span>
+              </span>
+              <!-- C Canva -->
+              <span data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="inline-flex items-center gap-gutter-sm px-4 py-2 rounded-full bg-surface-container border border-outline-variant text-on-surface font-label text-label-lg">
+                <span class="inline-flex items-center justify-center w-6 h-6 rounded-sm bg-primary font-mono text-label-sm text-on-primary" aria-hidden="true">C</span>
+                <span data-design-text-token="label-lg">Canva</span>
+              </span>
+              <!-- Alight Motion -->
+              <span data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="inline-flex items-center gap-gutter-sm px-4 py-2 rounded-full bg-surface-container border border-outline-variant text-on-surface font-label text-label-lg">
+                <span class="inline-flex items-center justify-center w-6 h-6 rounded-sm bg-surface-container-high text-on-surface" aria-hidden="true">
+                  <span class="material-symbols-outlined text-label-lg">animation</span>
+                </span>
+                <span data-design-text-token="label-lg">Alight Motion</span>
+              </span>
+            </div>
+          </div>
+
+          <!-- Right Tilted Stacked Cards (Signature Reference Motif) -->
+          <div class="lg:col-span-7 flex flex-col gap-6 items-center">
+            <!-- Card 1: Crimson -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="w-full max-w-md rounded-lg bg-primary text-on-primary p-7 flex flex-col gap-gutter-md shadow-2xl md:-rotate-3 hover:rotate-0 transition-transform duration-card-hover ease-card-hover">
+              <header class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">movie_edit</span>
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-primary">Motion Graphics</h3>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-primary">
+                Dynamic keyframes, kinetic typography, and custom visual effects that bring energy and clarity to every frame.
+              </p>
+              <footer class="flex flex-wrap items-center gap-gutter-sm pt-1">
+                <span data-design-text-token="label-sm" class="px-3 py-1 rounded-full border border-on-primary/50 text-label-sm text-on-primary">After Effects</span>
+                <span data-design-text-token="label-sm" class="px-3 py-1 rounded-full border border-on-primary/50 text-label-sm text-on-primary">Alight Motion</span>
+                <span data-design-text-token="label-sm" class="px-3 py-1 rounded-full border border-on-primary/50 text-label-sm text-on-primary">Kinetic Type</span>
+              </footer>
+            </article>
+
+            <!-- Card 2: Dark -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="w-full max-w-md rounded-lg bg-surface-container border border-outline-variant text-on-surface p-7 flex flex-col gap-gutter-md shadow-2xl md:rotate-2 hover:rotate-0 transition-transform duration-card-hover ease-card-hover">
+              <header class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-headline-md text-accent" aria-hidden="true">bolt</span>
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Short-Form Hooks &amp; Pacing</h3>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                Scroll-stopping openings, tight rhythmic cuts, and retention-focused storytelling built for Reels, Shorts, and TikTok.
+              </p>
+              <footer class="flex flex-wrap items-center gap-gutter-sm pt-1">
+                <span data-design-text-token="label-sm" class="px-3 py-1 rounded-full border border-outline-variant text-label-sm text-on-surface-variant">CapCut</span>
+                <span data-design-text-token="label-sm" class="px-3 py-1 rounded-full border border-outline-variant text-label-sm text-on-surface-variant">Retention Cuts</span>
+                <span data-design-text-token="label-sm" class="px-3 py-1 rounded-full border border-outline-variant text-label-sm text-on-surface-variant">Sound Design</span>
+              </footer>
+            </article>
+
+            <!-- Card 3: Crimson -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="w-full max-w-md rounded-lg bg-primary text-on-primary p-7 flex flex-col gap-gutter-md shadow-2xl md:-rotate-2 hover:rotate-0 transition-transform duration-card-hover ease-card-hover">
+              <header class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">palette</span>
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-primary">Color Grading &amp; Timing</h3>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-primary">
+                Cinematic LUTs, mood-driven color balance, and seamless long-form narrative pacing that keeps viewers locked in.
+              </p>
+              <footer class="flex flex-wrap items-center gap-gutter-sm pt-1">
+                <span data-design-text-token="label-sm" class="px-3 py-1 rounded-full border border-on-primary/50 text-label-sm text-on-primary">Color Grading</span>
+                <span data-design-text-token="label-sm" class="px-3 py-1 rounded-full border border-on-primary/50 text-label-sm text-on-primary">Long-Form Cuts</span>
+                <span data-design-text-token="label-sm" class="px-3 py-1 rounded-full border border-on-primary/50 text-label-sm text-on-primary">Look Dev</span>
+              </footer>
+            </article>
+
+            <!-- Card 4: Dark -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="w-full max-w-md rounded-lg bg-surface-container border border-outline-variant text-on-surface p-7 flex flex-col gap-gutter-md shadow-2xl md:rotate-2 hover:rotate-0 transition-transform duration-card-hover ease-card-hover">
+              <header class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-headline-md text-accent" aria-hidden="true">brush</span>
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Thumbnails &amp; Visual Design</h3>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                High-CTR YouTube thumbnails, clean layouts, and custom graphic overlays crafted to earn attention on any feed.
+              </p>
+              <footer class="flex flex-wrap items-center gap-gutter-sm pt-1">
+                <span data-design-text-token="label-sm" class="px-3 py-1 rounded-full border border-outline-variant text-label-sm text-on-surface-variant">Photoshop</span>
+                <span data-design-text-token="label-sm" class="px-3 py-1 rounded-full border border-outline-variant text-label-sm text-on-surface-variant">Canva</span>
+                <span data-design-text-token="label-sm" class="px-3 py-1 rounded-full border border-outline-variant text-label-sm text-on-surface-variant">Thumbnails</span>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Me, Education & Languages -->
+      <section id="about" class="reveal-on-scroll max-w-5xl mx-auto px-gutter-lg py-20">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-10 items-start">
+          <!-- Left Portrait & Role -->
+          <div class="md:col-span-4 flex flex-col gap-gutter-md">
+            <div class="aspect-[3/4] w-full rounded-lg overflow-hidden bg-surface-container border border-outline-variant">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDFHZovwv7gpXjwCoY_J631wmDX4Wz_mRXlkxOQQGx_6zU2YRJXFTG0dMQ68Xfr5OCw3eRUrdeqipmAanhw210i2aFGW4z95_nrBVs2KVgrtskXHCSHIMD3nB4cSGTLyqBCXutWYG7ZTfRaWoGdHTvczu9RQYwCEW6rmV0cUqUpkxf_U48dAphO9yYFWPP2-pxv43e1CKphvggxvjh8CKt5aASqFFSskMbTu9ruyVwp1v3oZJA99vxdzA" alt="Studio portrait of Shaik Areef" class="w-full h-full object-cover" data-stitch-original-src="e1e3d031a1dec7bd===../../images/about_portrait.jpg">
+            </div>
+            <div>
+              <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Shaik Areef</h2>
+              <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Video Editor | Motion Graphics Specialist</p>
+            </div>
+          </div>
+
+          <!-- Right Bio, Education & Languages -->
+          <div class="md:col-span-8 flex flex-col gap-gutter-xl">
+            <div class="flex flex-col gap-gutter-md">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant uppercase tracking-widest">About Me</span>
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface text-pretty">
+                Curious and passionate, I&#39;m a video editor focused on creating clean, engaging content that holds attention.
+              </p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                I shape raw footage into smooth, engaging visuals, bringing stories to life through expert pacing, color grading, and timing. Whether it&#39;s a fast-paced short-form hook or a cohesive long-form narrative, every cut serves the story.
+              </p>
+            </div>
+
+            <!-- Education -->
+            <div class="flex flex-col gap-gutter-md">
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Education</h3>
+              <article data-component-id="card-education" data-component-type="card" data-component-variant="outlined" class="rounded-lg bg-surface-container border border-outline-variant p-6 flex flex-col gap-gutter-sm">
+                <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                  <div>
+                    <h4 data-design-text-token="title-md" class="font-headline text-title-md text-on-surface">Santhiram Engineering College</h4>
+                    <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">B.Tech / Professional Degree</p>
+                  </div>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant">2026 - Present</span>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                  Specializing in technical domains, coupling core analytical foundations with creative design &amp; video output.
+                </p>
+              </article>
+            </div>
+
+            <!-- Languages -->
+            <div class="flex flex-col gap-gutter-md">
+              <div>
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Languages</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                  Fluent communication channels for seamless project collaboration, script editing, and client relations.
+                </p>
+              </div>
+              <div class="flex flex-wrap gap-3">
+                <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center px-4 py-1.5 rounded-full bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-sm">
+                  <span data-design-text-token="label-sm">English</span>
+                </span>
+                <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center px-4 py-1.5 rounded-full bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-sm">
+                  <span data-design-text-token="label-sm">Hindi</span>
+                </span>
+                <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center px-4 py-1.5 rounded-full bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-sm">
+                  <span data-design-text-token="label-sm">Telugu</span>
+                </span>
+                <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center px-4 py-1.5 rounded-full bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-sm">
+                  <span data-design-text-token="label-sm">Urdu</span>
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Contact & Collaboration Footer -->
+    <footer id="contact" class="reveal-on-scroll border-t border-outline-variant pt-20 overflow-hidden bg-surface-dim/40">
+      <div class="max-w-5xl mx-auto px-gutter-lg flex flex-col gap-12">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-md max-w-xl">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant uppercase tracking-widest">Contact &amp; Collaboration</span>
+            <h2 data-component-id="typography-display-footer" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
+              Ready to <span class="text-accent">level up</span> your Content?
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+              Let&#39;s collaborate on your next project. Reach out directly or check out my handles for updates.
+            </p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-gutter-md shrink-0">
+            <a href="https://wa.me/918309355948" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center gap-gutter-sm px-6 py-3 rounded-full bg-primary text-on-primary font-label text-label-lg shadow-xl hover:opacity-90 transition-opacity duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg">WhatsApp Direct</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
+            </a>
+            <a href="mailto:shaikareef2005@gmail.com" class="inline-flex items-center gap-gutter-sm px-6 py-3 rounded-full bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-lg hover:border-outline transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">mail</span>
+              <span data-design-text-token="label-lg">Email Me</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Contact Details Cards Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md pb-10 border-b border-outline-variant items-stretch">
+          <a href="tel:+918309355948" class="group rounded-md bg-surface-container border border-outline-variant p-5 flex flex-col justify-between gap-gutter-md hover:border-outline transition-colors duration-state-change">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Call / Telegram</span>
+              <span class="material-symbols-outlined text-title-md text-on-surface-variant group-hover:text-on-surface" aria-hidden="true">call</span>
+            </div>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface tabular-nums">+91 8309355948</span>
+          </a>
+
+          <a href="https://wa.me/918309355948" target="_blank" rel="noopener noreferrer" class="group rounded-md bg-surface-container border border-outline-variant p-5 flex flex-col justify-between gap-gutter-md hover:border-outline transition-colors duration-state-change">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">WhatsApp Direct</span>
+              <span class="material-symbols-outlined text-title-md text-on-surface-variant group-hover:text-on-surface" aria-hidden="true">chat</span>
+            </div>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface tabular-nums">+91 8309355948</span>
+          </a>
+
+          <a href="mailto:shaikareef2005@gmail.com" class="group rounded-md bg-surface-container border border-outline-variant p-5 flex flex-col justify-between gap-gutter-md hover:border-outline transition-colors duration-state-change">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Email Address</span>
+              <span class="material-symbols-outlined text-title-md text-on-surface-variant group-hover:text-on-surface" aria-hidden="true">mail</span>
+            </div>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface break-all">shaikareef2005@gmail.com</span>
+          </a>
+
+          <div class="rounded-md bg-surface-container border border-outline-variant p-5 flex flex-col justify-between gap-gutter-md">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Social Channels</span>
+              <span class="material-symbols-outlined text-title-md text-on-surface-variant" aria-hidden="true">smart_display</span>
+            </div>
+            <div class="flex items-center gap-gutter-md">
+              <a href="https://www.youtube.com/@aq.graphix" target="_blank" rel="noopener noreferrer" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface hover:text-accent transition-colors duration-state-change">YouTube</a>
+              <a href="https://www.instagram.com/aq.graphix/" target="_blank" rel="noopener noreferrer" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface hover:text-accent transition-colors duration-state-change">Instagram</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Footer Menu -->
+        <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-lg">
+            <a href="#overview" data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant hover:text-on-surface">Overview</a>
+            <a href="#works" data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant hover:text-on-surface">Works</a>
+            <a href="#toolkit" data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant hover:text-on-surface">Toolkit</a>
+            <a href="#about" data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant hover:text-on-surface">About</a>
+          </div>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">© 2026 Shaik Areef</span>
+        </div>
+      </div>
+
+      <!-- Oversized Brand Wordmark -->
+      <div class="max-w-6xl mx-auto px-gutter-lg pt-10 pb-4 text-center">
+        <p data-design-text-token="display-xl" class="font-display text-display-xl-mobile md:text-display-xl text-accent tracking-tight uppercase select-none">SHAIK AREEF</p>
+      </div>
+    </footer>
+
+  </div>
+
+
+</body></html>
