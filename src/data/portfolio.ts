@@ -1,4 +1,9 @@
 import aboutPortraitImg from '../assets/images/about-portrait.jpg';
+import client1Img from '../assets/images/client-1.jpg';
+import client2Img from '../assets/images/client-2.jpg';
+import client3Img from '../assets/images/client-3.jpg';
+import client4Img from '../assets/images/client-4.jpg';
+import client5Img from '../assets/images/client-5.jpg';
 import heroAvatarImg from '../assets/images/hero-avatar.png';
 
 export type WorkCategory =
@@ -84,6 +89,7 @@ export interface ClientReview {
   rating: number;
   quote: string;
   initials: string;
+  avatarUrl: string;
 }
 
 export const PROFILE = {
@@ -324,6 +330,14 @@ export const CAPABILITY_CARDS: CapabilityCard[] = [
   },
 ];
 
+export const CLIENT_BADGE_PHOTOS: readonly string[] = [
+  client1Img,
+  client2Img,
+  client3Img,
+  client4Img,
+  client5Img,
+];
+
 export const CLIENT_REVIEWS: ClientReview[] = [
   {
     id: 'review-saas-motion',
@@ -334,6 +348,7 @@ export const CLIENT_REVIEWS: ClientReview[] = [
     quote:
       'Areef turned our product walkthrough into a crisp motion graphics edit. Clean easing, sharp typography, and instant visual clarity.',
     initials: 'RM',
+    avatarUrl: client1Img,
   },
   {
     id: 'review-personal-brand',
@@ -344,6 +359,7 @@ export const CLIENT_REVIEWS: ClientReview[] = [
     quote:
       'My short-form reels finally hold attention past the first three seconds. His pacing, captions, and sound design elevated my brand.',
     initials: 'KR',
+    avatarUrl: client2Img,
   },
   {
     id: 'review-brand-promo',
@@ -354,5 +370,6 @@ export const CLIENT_REVIEWS: ClientReview[] = [
     quote:
       'Fast turnaround and zero back-and-forth. He nailed the color grade, speed ramps, and audio rhythm for our promo on the first cut.',
     initials: 'AV',
+    avatarUrl: client3Img,
   },
 ];
