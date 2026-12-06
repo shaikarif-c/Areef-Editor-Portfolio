@@ -1,3 +1,6 @@
+import aboutPortraitImg from '../assets/images/about-portrait.jpg';
+import heroAvatarImg from '../assets/images/hero-avatar.png';
+
 export type WorkCategory =
   | 'Personal Branding'
   | 'Brand Promos'
@@ -84,10 +87,8 @@ export const PROFILE = {
     "I shape raw footage into smooth, engaging visuals, bringing stories to life through expert pacing, color grading, and timing. Whether it's a fast-paced short-form hook or a cohesive long-form narrative, every cut serves the story.",
   quote:
     '“I shape raw footage into smooth, engaging visuals, bringing stories to life through expert pacing, color grading, and timing.”',
-  avatarUrl:
-    'https://lh3.googleusercontent.com/aida/ALJJyrAeEMTZhyP22EiL4IOeNCRWjHK050LQI9FUOOdpFiDtQ_uDHC1Xf_24Y_dT1KOd252_YjJn9tW2aoG6obHhd711kSTJwDm033tJCYan7RuKUYE136HHTYwan_8shE-WbflUbKdrP74Pidz4oc9DL8hk5kevK1uOe_s-U32956A2QklEdwv0wL58ny7JCU01WvHW97O6j86vj5KpZ1hTjjqQj8qLb0IlLLJ2eEaHYxI3eWxfR6SQjX1bcg',
-  portraitUrl:
-    'https://lh3.googleusercontent.com/aida/ALJJyrDFHZovwv7gpXjwCoY_J631wmDX4Wz_mRXlkxOQQGx_6zU2YRJXFTG0dMQ68Xfr5OCw3eRUrdeqipmAanhw210i2aFGW4z95_nrBVs2KVgrtskXHCSHIMD3nB4cSGTLyqBCXutWYG7ZTfRaWoGdHTvczu9RQYwCEW6rmV0cUqUpkxf_U48dAphO9yYFWPP2-pxv43e1CKphvggxvjh8CKt5aASqFFSskMbTu9ruyVwp1v3oZJA99vxdzA',
+  avatarUrl: heroAvatarImg,
+  portraitUrl: aboutPortraitImg,
   whatsappUrl: 'https://wa.me/918309355948',
   telUrl: 'tel:+918309355948',
   phoneDisplay: '+91 8309355948',

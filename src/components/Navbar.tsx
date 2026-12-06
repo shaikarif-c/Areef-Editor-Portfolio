@@ -74,12 +74,12 @@ export function Navbar() {
           <motion.div
             whileHover={{rotate: -6, scale: 1.08}}
             transition={FRAMER_SPRING}
-            className="w-8 h-8 rounded-full overflow-hidden border border-outline-variant shrink-0"
+            className="w-8 h-8 rounded-full overflow-hidden border border-outline-variant bg-surface-container-high shrink-0"
           >
             <ResilientImage
               src={PROFILE.avatarUrl}
               alt="Shaik Areef avatar"
-              className="w-full h-full object-cover"
+              className="w-full h-full object-cover object-[50%_35%]"
               fallbackLabel="SA"
               fallbackIcon="person"
             />

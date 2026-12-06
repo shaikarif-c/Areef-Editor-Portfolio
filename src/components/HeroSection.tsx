@@ -73,12 +73,12 @@ export function HeroSection() {
                 ease: 'easeInOut',
               }}
               whileHover={{scale: 1.03, rotate: 1}}
-              className="relative w-64 h-64 sm:w-80 sm:h-80 md:w-96 md:h-96 rounded-full overflow-hidden shadow-2xl"
+              className="relative w-64 h-64 sm:w-80 sm:h-80 md:w-96 md:h-96 rounded-full overflow-hidden bg-gradient-to-b from-surface-container-high/60 via-surface-container/70 to-surface shadow-2xl"
             >
               <ResilientImage
                 src={PROFILE.avatarUrl}
-                alt="3D stylized portrait of Shaik Areef"
-                className="w-full h-full object-cover"
+                alt="Portrait of Shaik Areef"
+                className="w-full h-full object-cover object-[50%_35%]"
                 fallbackLabel="Shaik Areef"
                 fallbackIcon="face"
               />
